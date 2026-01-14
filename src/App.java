@@ -26,7 +26,7 @@ public class App {
                         System.out.println("NUEVO DISCO");
                         System.out.println("-------------------");
                         System.out.println("-------------------");
-                        System.out.println("Por favor, introduzca los datos del disco.");
+                        System.out.println("Por favor, introduzca los datos del disco, para buscarlo.");
                         System.out.print("1.Codigo: ");
                         sc.nextLine();
                         String codigo = sc.nextLine();
@@ -43,7 +43,23 @@ public class App {
                         break;
                     case 3:
 
-                        System.out.println("Introduzca los nuevos datos del disco o intro para dejarlos igual: ");
+                        System.out.println("MODIFICAR");
+                        System.out.println("===========");
+                        System.out.print("Por favor, introduzca el código del disco cuyos datos desea cambiar: ");
+                        sc.nextLine();
+                        codigo = sc.nextLine();
+                        System.out.println("Introduzca los nuevos datos del disco o INTRO para dejarlos igual.");
+                        System.out.print("Codigo: ");
+                        String codigoNew = sc.nextLine();
+                        System.out.print("Autor: ");
+                        autor = sc.nextLine();
+                        System.out.print("Titulo: ");
+                        titulo = sc.nextLine();
+                        System.out.print("Genero: ");
+                        genero = sc.nextLine();
+                        System.out.print("Duracion: ");
+                        duracion = sc.nextInt();
+                        ControlarDiscos.modificarDisco(musica, codigo,codigoNew, autor, titulo, genero, duracion);
 
                         break;
                     case 4:
